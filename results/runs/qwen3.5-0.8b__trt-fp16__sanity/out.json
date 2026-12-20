@@ -1,0 +1,27 @@
+{
+    "input_file": "/job/scripts/prompt.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>user\nExplain in three sentences why the sky is blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 66,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Explain in three sentences why the sky is blue.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "The sky appears blue because sunlight hits the Earth's atmosphere, where the shorter wavelengths of blue light scatter more efficiently than the longer wavelengths of red and orange light. This scattering effect is most pronounced at the upper levels of the atmosphere, where the path length for blue light is greatest, giving us the familiar blue hue we see.",
+            "request_idx": 0,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+/job/src/TensorRT-Edge-LLM/build/bin/llm_inference --engine-dir /data/engines/qwen3.5-4b-int4awq/llm --input-file /job/scripts/prompt.json --output-file /job/out/runs/qwen3.5-4b__trt-int4awq__sanity/out.json 

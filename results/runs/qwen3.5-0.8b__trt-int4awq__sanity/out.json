@@ -1,0 +1,27 @@
+{
+    "input_file": "/job/scripts/prompt.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>user\nExplain in three sentences why the sky is blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 94,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Explain in three sentences why the sky is blue.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "Light travels in waves, and when it passes through Earth's atmosphere, the air molecules scatter these shorter-wavelength blue light in all directions, a phenomenon known as Rayleigh scattering. This scattering effect is most pronounced for shorter wavelengths, which is why the sky appears blue to our eyes.\n\nThe sky is blue because the atmosphere is thicker near the surface and thinner in the upper atmosphere, allowing the scattered blue light to reach our eyes from every point on the Earth.",
+            "request_idx": 0,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        }
+    ]
+}

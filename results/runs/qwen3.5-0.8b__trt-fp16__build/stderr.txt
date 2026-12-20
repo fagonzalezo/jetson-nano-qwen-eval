@@ -1,0 +1,21 @@
+[13:50:59.811] [WARNING] [TensorRT] ModelImporter.cpp:739: Make sure input logits_indices has Int64 binding.
+[13:50:59.841] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:50:59.841] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:50:59.841] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.130] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.130] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.130] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.144] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.144] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.144] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.157] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.157] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.157] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.171] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.171] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.171] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.187] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.187] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.187] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[13:51:03.939] [WARNING] [TensorRT] Unused Input: positions
+[13:51:04.112] [WARNING] [TensorRT] [RemoveDeadLayers] Input Tensor positions is unused or used only at compile-time, but is not being removed.

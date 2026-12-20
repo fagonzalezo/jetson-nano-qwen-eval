@@ -1,0 +1,16 @@
+# gc-llm: build/run userland for llama.cpp and TensorRT Edge-LLM on the Jetson.
+# CUDA 13.2 (/usr/local/cuda-13.2) and TensorRT 10.16.2 (JetPack packages) are
+# bind-mounted read-only from the host at run time (see gcllm), so the
+# binaries use exactly the JetPack 7.2 stack NVIDIA supports for Orin.
+# LIBRARY_PATH: the Edge-LLM link line has bare -lcudart/-lcudadevrt (the host
+# resolves them through its CUDA ld.so.conf entries; the container needs this).
+FROM ubuntu:24.04
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential cmake ninja-build git ca-certificates curl pkg-config \
+        python3 python3-venv python3-pip libcurl4-openssl-dev libssl-dev file \
+    && rm -rf /var/lib/apt/lists/* \
+    && ln -s /usr/local/cuda-13.2 /usr/local/cuda
+ENV PATH=/usr/local/cuda/bin:$PATH \
+    LD_LIBRARY_PATH=/usr/local/cuda/lib64 \
+    LIBRARY_PATH=/usr/local/cuda/lib64

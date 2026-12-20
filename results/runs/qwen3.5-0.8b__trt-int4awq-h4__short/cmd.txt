@@ -1,0 +1,1 @@
+/job/src/TensorRT-Edge-LLM/build/bin/llm_bench --engine-dir /data/engines/qwen3.5-0.8b-int4awq-h4/llm --mode generate --input-len 128 --osl 128 --batch-size 1 --warmup 3 --iterations 10 --output-dir /job/out/runs/qwen3.5-0.8b__trt-int4awq-h4__short/report 

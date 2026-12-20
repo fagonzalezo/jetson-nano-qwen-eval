@@ -1,0 +1,27 @@
+[14:29:45.036] [WARNING] [TensorRT] ModelImporter.cpp:739: Make sure input logits_indices has Int64 binding.
+[14:29:45.073] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:45.073] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:45.073] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.394] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.394] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.394] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.411] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.411] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.411] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.428] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.428] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.428] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.445] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.445] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.445] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.464] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.464] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.464] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.481] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.481] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.481] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.499] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute supports_bounded_kv_cache not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.499] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute ctm_semaphore_capacity not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:48.499] [WARNING] [TensorRT] onnxOpImporters.cpp:7639: Attribute xqa_jit_kernels not found in plugin node! Ensure that the plugin creator has a default value defined or the engine may fail to build.
+[14:29:49.318] [WARNING] [TensorRT] Unused Input: positions
+[14:29:49.756] [WARNING] [TensorRT] [RemoveDeadLayers] Input Tensor positions is unused or used only at compile-time, but is not being removed.

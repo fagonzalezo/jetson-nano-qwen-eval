@@ -1,0 +1,24 @@
+# Model weights, engines and other binaries: rebuild them with the scripts (see README)
+models/
+*.gguf
+*.onnx
+*.onnx.data
+*.safetensors
+*.engine
+*.plan
+*.bin
+*.pt
+*.pth
+*.tar
+*.tar.gz
+*.zip
+*.so
+
+# Python
+__pycache__/
+*.pyc
+venv*/
+.venv/
+
+# Cluster scripts with site-specific paths and accounts (kept local only)
+occidata/

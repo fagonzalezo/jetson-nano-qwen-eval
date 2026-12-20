@@ -1,0 +1,27 @@
+{
+    "input_file": "/job/scripts/prompt.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>user\nExplain in three sentences why the sky is blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 83,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Explain in three sentences why the sky is blue.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "Sunlight appears white but is actually composed of all colors of the rainbow, each traveling at the same speed. When this light hits Earth's atmosphere, shorter blue wavelengths are scattered more strongly in all directions by gas molecules than longer red wavelengths, a phenomenon known as Rayleigh scattering. Consequently, when we look up at the sky, our eyes receive this scattered blue light, making the sky appear blue to us.",
+            "request_idx": 0,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        }
+    ]
+}

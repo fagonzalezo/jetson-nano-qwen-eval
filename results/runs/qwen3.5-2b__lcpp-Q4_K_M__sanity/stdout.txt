@@ -1,0 +1,33 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-8f3abef
+model      : /data/gguf/qwen3.5-2b-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Explain in three sentences why the sky is blue.
+Sunlight contains all colors of the visible spectrum, but the atmosphere scatters shorter wavelengths more effectively than longer ones. This phenomenon, known as Rayleigh scattering, causes blue light to be scattered in all directions more strongly than red light. Consequently, when you look up, your eyes receive more scattered blue light from the atmosphere than any other color.
+
+[ Prompt: 159.4 t/s | Generation: 43.0 t/s ]
+
+
+Exiting...

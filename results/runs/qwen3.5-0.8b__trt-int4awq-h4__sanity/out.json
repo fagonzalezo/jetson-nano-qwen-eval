@@ -1,0 +1,27 @@
+{
+    "input_file": "/job/scripts/prompt.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>user\nExplain in three sentences why the sky is blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 126,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Explain in three sentences why the sky is blue.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "Light travels in waves, and when it hits the Earth's atmosphere, these waves scatter off the tiny particles of dust, water vapor, and nitrogen and oxygen in the air. This scattering of light is what gives the sky its blue color, as the blue light from the sun is scattered in all directions by these particles, making the sky appear blue to our eyes.\n\nThe sky is blue because the Earth's atmosphere is thick enough to scatter all the blue light of the sun, while the shorter wavelengths of other colors like red and orange are scattered less and travel in straight lines, allowing us to see the sky as blue.",
+            "request_idx": 0,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        }
+    ]
+}

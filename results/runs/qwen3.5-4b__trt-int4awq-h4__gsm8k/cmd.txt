@@ -1,0 +1,1 @@
+/job/src/TensorRT-Edge-LLM/build/bin/llm_inference --engine-dir /data/engines/qwen3.5-4b-int4awq-h4/llm --input-file /job/eval/edgellm_gsm8k.json --output-file /job/out/runs/qwen3.5-4b__trt-int4awq-h4__gsm8k/out.json 

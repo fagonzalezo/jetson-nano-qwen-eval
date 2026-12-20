@@ -1,0 +1,49 @@
+{
+    "input_file": "/job/eval/edgellm_gsm8k2.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>user\nJosh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?\n\nSolve this step by step. End with a final line of the form \"The answer is N\", where N is a number.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 299,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?\n\nSolve this step by step. End with a final line of the form \"The answer is N\", where N is a number.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "To find the total profit, we need to determine the total value of the house and subtract the cost of the house.\n\n**Step 1: Calculate the total value of the house.**\nThe problem states that the house's value increased by 150%. This means the new value is 1.15 times the original value.\n$$ \\text{New Value} = \\text{Original Value} \\times 1.15 $$\n$$ \\text{New Value} = 80,000 \\times 1.15 = 92,000 $$\n\n**Step 2: Calculate the total cost of the house.**\nThe cost of the house is the original purchase price plus the cost of the repairs.\n$$ \\text{Cost} = \\$80,000 + \\$50,000 = \\$130,000 $$\n\n**Step 3: Calculate the profit.**\nProfit is defined as the total value minus the total cost.\n$$ \\text{Profit} = \\text{New Value} - \\text{Cost} $$\n$$ \\text{Profit} = \\$92,000 - \\$130,000 = -\\$38,000 $$\n\nThe negative result indicates that the house was worth less than it cost, resulting in a loss.\n\nThe answer is -38000",
+            "request_idx": 0,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        },
+        {
+            "batch_idx": 0,
+            "finish_reason": "end-of-sequence",
+            "formatted_complete_request": "<|im_start|>user\nMarie ordered one chicken meal that costs $12, 5 packs of milk that costs $3 each, 4 apples that cost $1.50 each, and some boxes of pizza. Marie paid a total of $50. How many boxes of pizza did Marie order if each box costs $8.50?\n\nSolve this step by step. End with a final line of the form \"The answer is N\", where N is a number.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 268,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Marie ordered one chicken meal that costs $12, 5 packs of milk that costs $3 each, 4 apples that cost $1.50 each, and some boxes of pizza. Marie paid a total of $50. How many boxes of pizza did Marie order if each box costs $8.50?\n\nSolve this step by step. End with a final line of the form \"The answer is N\", where N is a number.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "To find the number of boxes of pizza Marie ordered, we need to determine the total cost of the other items and subtract it from the total amount paid.\n\n**Step 1: Calculate the cost of the other items.**\n*   **Chicken meal:** $12\n*   **Milk:** 5 packs $\\times$ $3 = $15\n*   **Apples:** 4 apples $\\times$ $1.50 = $6\n*   **Total cost of other items:** $12 + $15 + $6 = $33\n\n**Step 2: Calculate the cost of the boxes of pizza.**\n*   Marie paid a total of $50.\n*   The cost of the boxes of pizza is equal to the total amount paid minus the cost of the other items.\n*   Cost of boxes of pizza = $50 - $33 = $17\n\n**Step 3: Determine the number of boxes of pizza.**\n*   The cost of one box of pizza is $8.50.\n*   Number of boxes = Total cost / Cost per box\n*   Number of boxes = $17 / $8.50\n*   Number of boxes = 2\n\nThe answer is 2.",
+            "request_idx": 1,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        }
+    ]
+}

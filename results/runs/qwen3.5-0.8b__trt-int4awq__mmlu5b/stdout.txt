@@ -1,0 +1,58 @@
+[18:53:12.476] [INFO] [llm_inference.cpp:357:parseLLMInferenceArgs] args.inputFile: /job/eval/edgellm_mmlu5b.json
+[18:53:12.477] [INFO] [llm_inference.cpp:363:parseLLMInferenceArgs] args.engineDir: /data/engines/qwen3.5-0.8b-int4awq/llm
+[18:53:12.477] [INFO] [llm_inference.cpp:379:parseLLMInferenceArgs] args.outputFile: /job/out/runs/qwen3.5-0.8b__trt-int4awq__mmlu5b/out.json
+[18:53:12.477] [INFO] [trtUtils.cpp:120:loadEdgellmPluginLib] TensorRT Edge-LLM plugin: /job/src/TensorRT-Edge-LLM/build/lib/libNvInfer_edgellm_plugin.so
+[18:53:12.498] [INFO] [llm_inference.cpp:811:main] Successfully parsed 0 LoRA weights from input file.
+[18:53:12.498] [INFO] [llm_inference.cpp:812:main] Successfully parsed 5 batches of requests from input file.
+[18:53:12.842] [INFO] [externalWeightManager.cpp:1120:report] Loaded 144 transformed model weight tensor(s) in 205 ms
+[18:53:12.843] [INFO] [llmRuntimeUtils.cpp:901:loadEmbeddingTable] Loading embedding artifact into device memory
+[18:53:13.578] [INFO] [llmRuntimeUtils.cpp:988:loadEmbeddingTable] Loaded FP16 embedding: [248320, 1024]
+[18:53:13.578] [INFO] [llmEngineConfig.cpp:1642:parseEngineConfig] reading /data/engines/qwen3.5-0.8b-int4awq/llm/config.json
+[18:53:13.579] [INFO] [llmRuntimeUtils.cpp:633:collectRopeConfig] Collected rope config: RopeConfig:  type: MRope  rotaryScale: 1  rotaryTheta: 1e+07  partialRotaryFactor: 1  maxPositionEmbeddings: 262144
+[18:53:13.579] [INFO] [llmEngineConfig.cpp:1893:parseEngineConfig] LLMEngineConfig{ hiddenSize=1024 vocabSize=248320 outputVocabSize=248320 numDecoderLayers=24 numAttentionLayers=6 numKVHeads=2 headDim=256 rotaryDim=64 maxBatch=1 maxInputLen=2048 maxKVCapacity=2200 kvPoolPages=18 numSwaPages=0 swaKVCacheMode=full gemmaPleEnabled=false gemmaPleLayerCount=0 gemmaPleHiddenSize=0 padTokenId=-1 isSpecDecodeBase=false specDecodeType=0 loraRank=0 numLinearAttnLayers=18 recurrentStateDtype=0 convStateDtype=1 eosTokenIds=[248044] layers=[0:+gdn[16, 128, 128]+conv[6144, 4],1:+gdn[16, 128, 128]+conv[6144, 4],2:+gdn[16, 128, 128]+conv[6144, 4],3:kv(2x256,cap=0),4:+gdn[16, 128, 128]+conv[6144, 4],5:+gdn[16, 128, 128]+conv[6144, 4],6:+gdn[16, 128, 128]+conv[6144, 4],7:kv(2x256,cap=0),8:+gdn[16, 128, 128]+conv[6144, 4],9:+gdn[16, 128, 128]+conv[6144, 4],10:+gdn[16, 128, 128]+conv[6144, 4],11:kv(2x256,cap=0),12:+gdn[16, 128, 128]+conv[6144, 4],13:+gdn[16, 128, 128]+conv[6144, 4],14:+gdn[16, 128, 128]+conv[6144, 4],15:kv(2x256,cap=0),16:+gdn[16, 128, 128]+conv[6144, 4],17:+gdn[16, 128, 128]+conv[6144, 4],18:+gdn[16, 128, 128]+conv[6144, 4],19:kv(2x256,cap=0),20:+gdn[16, 128, 128]+conv[6144, 4],21:+gdn[16, 128, 128]+conv[6144, 4],22:+gdn[16, 128, 128]+conv[6144, 4],23:kv(2x256,cap=0)] }
+[18:53:13.579] [INFO] [trtEngineExecutor.cpp:336:TrtEngineExecutor] loading engine file: /data/engines/qwen3.5-0.8b-int4awq/llm/llm.engine
+[18:53:14.554] [INFO] [TensorRT] [MS] Running engine with multi stream info
+[18:53:14.555] [INFO] [TensorRT] [MS] Number of aux streams is 2
+[18:53:14.555] [INFO] [TensorRT] [MS] Number of total worker streams is 3
+[18:53:14.555] [INFO] [TensorRT] [MS] The main stream provided by execute/enqueue calls is the first worker stream
+[18:53:15.280] [INFO] [TensorRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +0, now: CPU 0, GPU 603 (MiB)
+[18:53:15.280] [INFO] [trtUtils.cpp:531:setNonBlockingAuxStreams] configured 2 non-blocking auxiliary stream(s) for execution context
+[18:53:15.280] [INFO] [trtEngineExecutor.cpp:359:TrtEngineExecutor] engine loaded successfully (241 I/O tensors)
+[18:53:15.280] [INFO] [modelArtifacts.cpp:212:loadFromEngineDir] Base EngineExecutor successfully loaded from /data/engines/qwen3.5-0.8b-int4awq/llm/llm.engine.
+[18:53:15.283] [INFO] [externalWeightManager.cpp:1329:validateAgainstEngine] Validated 144 external weight tensor(s) for base
+[18:53:15.283] [INFO] [modelArtifacts.cpp:68:loadTokenizer] Start loading tokenizer from model directory: /data/engines/qwen3.5-0.8b-int4awq/llm
+[18:53:16.326] [INFO] [tokenizer.cpp:584:loadVocabulary] Loaded 248044 vocabulary tokens
+[18:53:16.611] [INFO] [tokenizer.cpp:115:loadFromHF] Loaded 33 special tokens
+[18:53:16.794] [INFO] [tokenizer.cpp:143:loadFromHF] Successfully loaded tokenizer from /data/engines/qwen3.5-0.8b-int4awq/llm (vocab_size=248077)
+[18:53:16.885] [INFO] [modelArtifacts.cpp:71:loadTokenizer] Tokenizer successfully loaded from model directory: /data/engines/qwen3.5-0.8b-int4awq/llm
+[18:53:16.885] [INFO] [modelArtifacts.cpp:78:loadTokenizer] Loaded 1 EOS token IDs from config
+[18:53:16.885] [INFO] [runtimeCoordinator.cpp:74:RuntimeCoordinator] RuntimeCoordinator running single-device inline (no worker thread).
+[18:53:16.887] [INFO] [chatTemplate.cpp:671:load] Loaded provider Jinja chat template through Pantor Inja from /data/engines/qwen3.5-0.8b-int4awq/llm/chat_template.jinja
+[18:53:16.887] [INFO] [llmRankRuntime.cpp:328:initializeCommon] Runtime batch size set to: 1 (from engine bundle)
+[18:53:16.894] [INFO] [kvCacheManager.cpp:161:KVCacheManager] KVCacheManager(dtype=kHALF, layers=6, uniform=true) KV cache pool allocation: 28311552 bytes (27.00 MiB)
+[18:53:17.089] [INFO] [llmRankRuntime.cpp:528:initializeCommon] Runtime tensors successfully allocated.
+[18:53:17.090] [INFO] [guidedDecoder.cpp:840:initialize] GuidedDecoder initialized: maxBatchSize=1 maxRowsPerSlot=1 outputVocabSize=248320 bitmaskSize=7760 reducedVocab=no bitmaskBuffers=0.06 MB
+[18:53:17.103] [INFO] [llmRankRuntime.cpp:729:initializeCommon] Setup shared execution context memory: 90182144 bytes (base requires: 90182144, strategy requires: 0, vision requires: 0, audio requires: 0, action requires: 0)
+[18:53:17.104] [INFO] [runtimeCoordinator.cpp:319:operator()] [parallel rank 0/1] Runtime initialized.
+[18:53:17.105] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:17.876] [INFO] [trtEngineExecutor.cpp:615:captureGraph] captured graph (hash=0xee817295b41100c8)
+[18:53:17.876] [INFO] [decoderRegistry.cpp:141:captureCudaGraphs] Successfully captured decoding CUDA graphs for active decoding strategies.
+[18:53:17.876] [INFO] [llm_inference.cpp:978:main] Processing 5 batched requests...
+[18:53:17.876] [INFO] [llm_inference.cpp:988:main] Progress: 1/5 (20.000000%)
+[18:53:17.879] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:17.979] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.029] [INFO] [llm_inference.cpp:988:main] Progress: 2/5 (40.000000%)
+[18:53:18.031] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.122] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.140] [INFO] [llm_inference.cpp:988:main] Progress: 3/5 (60.000000%)
+[18:53:18.142] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.211] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.230] [INFO] [llm_inference.cpp:988:main] Progress: 4/5 (80.000000%)
+[18:53:18.232] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.322] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.375] [INFO] [llm_inference.cpp:988:main] Progress: 5/5 (100.000000%)
+[18:53:18.378] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.465] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[18:53:18.483] [INFO] [llm_inference.cpp:1120:main] Processing complete: 5/5 batched requests successful
+[18:53:18.483] [INFO] [llm_inference.cpp:1265:main] All responses exported to: /job/out/runs/qwen3.5-0.8b__trt-int4awq__mmlu5b/out.json
+[18:53:18.521] [INFO] [trtEngineExecutor.cpp:460:~TrtEngineExecutor] llm.engine: 9 graph replays, 1 graphs cached

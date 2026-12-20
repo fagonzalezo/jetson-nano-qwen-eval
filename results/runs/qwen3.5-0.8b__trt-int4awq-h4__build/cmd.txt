@@ -1,0 +1,1 @@
+/job/src/TensorRT-Edge-LLM/build/bin/llm_build --onnx-dir /data/onnx/qwen3.5-0.8b-int4awq-h4/llm --engine-dir /data/engines/qwen3.5-0.8b-int4awq-h4/llm --max-batch-size 1 --max-input-len 2048 --max-kv-cache-capacity 2200 

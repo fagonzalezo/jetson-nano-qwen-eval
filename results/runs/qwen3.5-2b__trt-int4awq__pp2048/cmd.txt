@@ -1,0 +1,1 @@
+/job/src/TensorRT-Edge-LLM/build/bin/llm_bench --engine-dir /data/engines/qwen3.5-2b-int4awq/llm --mode fixed_round --input-len 2048 --batch-size 1 --warmup 3 --iterations 10 --output-dir /job/out/runs/qwen3.5-2b__trt-int4awq__pp2048/report 

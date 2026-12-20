@@ -1,0 +1,137 @@
+[13:50:59.337] [INFO] [llmBuilder.cpp:379:build] Using TRT_VERSION=10.16.2
+[13:50:59.337] [INFO] [trtUtils.cpp:120:loadEdgellmPluginLib] TensorRT Edge-LLM plugin: /job/src/TensorRT-Edge-LLM/build/lib/libNvInfer_edgellm_plugin.so
+[13:50:59.347] [INFO] [llmBuilder.cpp:827:parseConfig] Heterogeneous head sizes from kv_layer_configs: 6 layers
+[13:50:59.347] [INFO] [llmBuilder.cpp:397:build] Using __LUNOWUD=-mlir:autotune:num_threads=1 -mlir:collective:fp4=off -cask_fusion:async_policy=1 -peep:fc_h_fusion=off
+[13:50:59.425] [INFO] [TensorRT] [MemUsageChange] Init CUDA: CPU +16, GPU +0, now: CPU 23, GPU 1800 (MiB)
+[13:50:59.801] [INFO] [llmBuilder.cpp:445:build] Parsing ONNX model: /data/onnx/qwen3.5-0.8b-fp16/llm/model.onnx
+[13:50:59.811] [INFO] [TensorRT] ----------------------------------------------------------------
+[13:50:59.811] [INFO] [TensorRT] Input filename:   /data/onnx/qwen3.5-0.8b-fp16/llm/model.onnx
+[13:50:59.811] [INFO] [TensorRT] ONNX IR version:  0.0.10
+[13:50:59.811] [INFO] [TensorRT] Opset version:    24
+[13:50:59.811] [INFO] [TensorRT] Producer name:    pytorch
+[13:50:59.811] [INFO] [TensorRT] Producer version: 2.14.0+cu126
+[13:50:59.811] [INFO] [TensorRT] Domain:           
+[13:50:59.811] [INFO] [TensorRT] Model version:    0
+[13:50:59.811] [INFO] [TensorRT] Doc string:       
+[13:50:59.811] [INFO] [TensorRT] ----------------------------------------------------------------
+[13:50:59.819] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:50:59.829] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:50:59.830] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:50:59.830] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:50:59.833] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:50:59.833] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:50:59.833] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:50:59.833] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:50:59.836] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:50:59.836] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:50:59.837] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:50:59.837] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:50:59.840] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[13:51:03.112] [INFO] [pluginJitCompiler.cpp:143:compilePluginJitKernel] Compiled XQA kernel for SM87, dtype=1, kv_dtype=1, head_dim=256, q_heads_per_kv=4, tokens_per_page=128, sliding_window=0, spec_decode=0, contiguous_query_swa=0 with NVRTC (127904 bytes, 3270 ms)
+[13:51:03.115] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[13:51:03.118] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.118] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.119] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.119] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.122] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.123] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.123] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.123] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.126] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.126] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.126] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.127] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.130] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[13:51:03.130] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[13:51:03.132] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.133] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.133] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.133] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.136] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.136] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.137] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.137] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.139] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.139] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.141] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.141] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.144] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[13:51:03.144] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[13:51:03.146] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.147] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.147] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.147] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.150] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.150] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.151] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.151] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.153] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.153] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.154] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.154] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.157] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[13:51:03.158] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[13:51:03.160] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.160] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.161] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.161] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.163] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.163] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.164] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.164] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.166] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.167] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.167] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.167] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.171] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[13:51:03.171] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[13:51:03.173] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.174] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.174] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.174] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.177] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.177] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.178] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.178] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.181] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[13:51:03.181] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[13:51:03.183] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[13:51:03.183] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[13:51:03.187] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[13:51:03.187] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[13:51:03.213] [INFO] [llmBuilder.cpp:497:build] Created directory /data/engines/qwen3.5-0.8b-fp16/llm for saving LLM engine.
+[13:51:03.920] [INFO] [TensorRT] [MemUsageChange] Init builder kernel library: CPU +132, GPU +116, now: CPU 439, GPU 2204 (MiB)
+[13:51:04.121] [INFO] [TensorRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[13:51:04.167] [INFO] [TensorRT] Compiler backend is used during engine build.
+[13:52:37.841] [INFO] [TensorRT] [GraphReduction] The approximate region cut reduction algorithm is called.
+[13:52:37.852] [INFO] [TensorRT] Detected 54 inputs and 43 output network tensors.
+[13:52:40.153] [INFO] [TensorRT] Total Host Persistent Memory: 94448 bytes
+[13:52:40.153] [INFO] [TensorRT] Total Device Persistent Memory: 0 bytes
+[13:52:40.153] [INFO] [TensorRT] Max Scratch Memory: 52428800 bytes
+[13:52:40.154] [INFO] [TensorRT] [BlockAssignment] Started assigning block shifts. This will take 351 steps to complete.
+[13:52:40.228] [INFO] [TensorRT] [BlockAssignment] Algorithm ShiftNTopDown took 74.0737ms to assign 24 blocks to 351 nodes requiring 199695872 bytes.
+[13:52:40.228] [INFO] [TensorRT] Total Activation Memory: 199692288 bytes
+[13:53:38.341] [INFO] [TensorRT] [GraphReduction] The approximate region cut reduction algorithm is called.
+[13:53:38.352] [INFO] [TensorRT] Detected 54 inputs and 43 output network tensors.
+[13:53:39.819] [INFO] [TensorRT] Total Host Persistent Memory: 94448 bytes
+[13:53:39.819] [INFO] [TensorRT] Total Device Persistent Memory: 0 bytes
+[13:53:39.819] [INFO] [TensorRT] Max Scratch Memory: 4874751 bytes
+[13:53:39.820] [INFO] [TensorRT] [BlockAssignment] Started assigning block shifts. This will take 351 steps to complete.
+[13:53:39.889] [INFO] [TensorRT] [BlockAssignment] Algorithm ShiftNTopDown took 69.0489ms to assign 24 blocks to 351 nodes requiring 4966400 bytes.
+[13:53:39.889] [INFO] [TensorRT] Total Activation Memory: 4966400 bytes
+[13:53:41.477] [INFO] [TensorRT] Total Weights Memory: 1504819616 bytes
+[13:53:41.489] [INFO] [TensorRT] Compiler backend is used during engine execution.
+[13:53:41.490] [INFO] [TensorRT] Engine generation completed in 157.37 seconds.
+[13:53:41.493] [INFO] [TensorRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 0 MiB, GPU 1438 MiB
+[13:53:42.853] [INFO] [TensorRT] [MemUsageStats] Peak memory usage during Engine building and serialization: CPU: 6081 MiB
+[13:53:44.867] [INFO] [builderUtils.cpp:450:buildAndSerializeEngine] Engine saved to /data/engines/qwen3.5-0.8b-fp16/llm/llm.engine
+[13:53:45.049] [INFO] [pluginUtils.cpp:102:builtForCompact] Compact build report: all 42 attention and recurrent plugin layers reserved the compact workspace.
+[13:53:45.052] [INFO] [llmBuilder.cpp:2261:copyConfig] Copied config.json with builder config to /data/engines/qwen3.5-0.8b-fp16/llm/config.json
+[13:53:45.053] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-0.8b-fp16/llm/tokenizer_config.json to /data/engines/qwen3.5-0.8b-fp16/llm/tokenizer_config.json
+[13:53:45.053] [INFO] [llmBuilder.cpp:2291:copyTokenizerFiles] Copied tokenizer file: tokenizer_config.json
+[13:53:45.073] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-0.8b-fp16/llm/tokenizer.json to /data/engines/qwen3.5-0.8b-fp16/llm/tokenizer.json
+[13:53:45.073] [INFO] [llmBuilder.cpp:2291:copyTokenizerFiles] Copied tokenizer file: tokenizer.json
+[13:53:45.074] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-0.8b-fp16/llm/chat_template.jinja to /data/engines/qwen3.5-0.8b-fp16/llm/chat_template.jinja
+[13:53:46.457] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-0.8b-fp16/llm/embedding.safetensors to /data/engines/qwen3.5-0.8b-fp16/llm/embedding.safetensors
+[13:53:46.457] [INFO] [llmBuilder.cpp:2639:copyEmbeddingFile] Copied embedding.safetensors to /data/engines/qwen3.5-0.8b-fp16/llm/embedding.safetensors
+[13:53:47.146] [INFO] [llm_build.cpp:609:main] [TP rank 0/1] LLM engine built successfully.

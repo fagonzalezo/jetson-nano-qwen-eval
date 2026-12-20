@@ -1,0 +1,80 @@
+torch 2.14.0+cu126 NVIDIA RTX A5000 | transformers 5.17.0
+=== qwen3.5-0.8b mmlu 2026-12-19T13:57:02-05:00
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   4%|▍         | 13/320 [00:00<00:02, 129.20it/s]Loading weights:  23%|██▎       | 75/320 [00:00<00:00, 406.32it/s]Loading weights:  41%|████▏     | 132/320 [00:00<00:00, 475.89it/s]Loading weights:  60%|█████▉    | 191/320 [00:00<00:00, 519.53it/s]Loading weights:  78%|███████▊  | 248/320 [00:00<00:00, 537.38it/s]Loading weights:  96%|█████████▌| 306/320 [00:00<00:00, 545.44it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 504.48it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+100/1000 16s
+200/1000 27s
+300/1000 41s
+400/1000 55s
+500/1000 70s
+600/1000 84s
+700/1000 97s
+800/1000 112s
+900/1000 128s
+1000/1000 141s
+wrote 1000 in 141s
+=== qwen3.5-0.8b gsm8k 2026-12-19T13:59:43-05:00
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:42,  7.50it/s]Loading weights:  19%|█▉        | 61/320 [00:00<00:00, 309.56it/s]Loading weights:  37%|███▋      | 119/320 [00:00<00:00, 417.13it/s]Loading weights:  56%|█████▋    | 180/320 [00:00<00:00, 480.45it/s]Loading weights:  74%|███████▍  | 238/320 [00:00<00:00, 510.81it/s]Loading weights:  92%|█████████▏| 294/320 [00:00<00:00, 526.22it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 463.36it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+100/200 1589s
+200/200 2941s
+wrote 200 in 2941s
+=== qwen3.5-2b mmlu 2026-12-19T14:49:51-05:00
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<01:33,  3.42it/s]Loading weights:   8%|▊         | 27/320 [00:00<00:03, 87.56it/s]Loading weights:  15%|█▍        | 47/320 [00:00<00:02, 121.61it/s]Loading weights:  25%|██▍       | 79/320 [00:00<00:01, 176.86it/s]Loading weights:  32%|███▏      | 101/320 [00:00<00:01, 179.08it/s]Loading weights:  41%|████▏     | 132/320 [00:00<00:00, 213.28it/s]Loading weights:  49%|████▉     | 156/320 [00:00<00:00, 209.97it/s]Loading weights:  58%|█████▊    | 185/320 [00:01<00:00, 229.79it/s]Loading weights:  66%|██████▌   | 210/320 [00:01<00:00, 221.93it/s]Loading weights:  74%|███████▍  | 238/320 [00:01<00:00, 233.71it/s]Loading weights:  82%|████████▏ | 263/320 [00:01<00:00, 223.52it/s]Loading weights:  91%|█████████▏| 292/320 [00:01<00:00, 234.71it/s]Loading weights:  99%|█████████▉| 316/320 [00:01<00:00, 230.12it/s]Loading weights: 100%|██████████| 320/320 [00:01<00:00, 195.37it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+100/1000 14s
+200/1000 25s
+300/1000 36s
+400/1000 48s
+500/1000 59s
+600/1000 70s
+700/1000 81s
+800/1000 93s
+900/1000 106s
+1000/1000 117s
+wrote 1000 in 117s
+=== qwen3.5-2b gsm8k 2026-12-19T14:51:56-05:00
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<01:30,  3.52it/s]Loading weights:   8%|▊         | 27/320 [00:00<00:03, 89.15it/s]Loading weights:  15%|█▍        | 47/320 [00:00<00:02, 123.59it/s]Loading weights:  25%|██▍       | 79/320 [00:00<00:01, 178.89it/s]Loading weights:  32%|███▏      | 101/320 [00:00<00:01, 181.48it/s]Loading weights:  41%|████▏     | 132/320 [00:00<00:00, 215.42it/s]Loading weights:  49%|████▉     | 156/320 [00:00<00:00, 212.19it/s]Loading weights:  58%|█████▊    | 185/320 [00:01<00:00, 232.02it/s]Loading weights:  66%|██████▌   | 210/320 [00:01<00:00, 223.28it/s]Loading weights:  74%|███████▍  | 238/320 [00:01<00:00, 235.47it/s]Loading weights:  82%|████████▏ | 263/320 [00:01<00:00, 220.34it/s]Loading weights:  91%|█████████▏| 292/320 [00:01<00:00, 236.59it/s]Loading weights:  99%|█████████▉| 317/320 [00:01<00:00, 233.95it/s]Loading weights: 100%|██████████| 320/320 [00:01<00:00, 197.08it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+100/200 1404s
+200/200 2777s
+wrote 200 in 2777s
+=== qwen3.5-4b mmlu 2026-12-19T15:40:32-05:00
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights:   0%|          | 1/426 [00:00<02:38,  2.68it/s]Loading weights:   3%|▎         | 14/426 [00:00<00:11, 36.43it/s]Loading weights:   7%|▋         | 28/426 [00:00<00:06, 63.16it/s]Loading weights:  10%|▉         | 42/426 [00:00<00:04, 82.36it/s]Loading weights:  13%|█▎        | 54/426 [00:00<00:04, 92.82it/s]Loading weights:  16%|█▌        | 67/426 [00:00<00:03, 100.13it/s]Loading weights:  19%|█▉        | 81/426 [00:01<00:03, 107.90it/s]Loading weights:  22%|██▏       | 95/426 [00:01<00:02, 114.16it/s]Loading weights:  25%|██▌       | 108/426 [00:01<00:02, 117.98it/s]Loading weights:  28%|██▊       | 121/426 [00:01<00:02, 118.95it/s]Loading weights:  31%|███▏      | 134/426 [00:01<00:02, 119.47it/s]Loading weights:  35%|███▍      | 148/426 [00:01<00:02, 122.21it/s]Loading weights:  38%|███▊      | 161/426 [00:01<00:02, 123.14it/s]Loading weights:  41%|████      | 174/426 [00:01<00:02, 121.89it/s]Loading weights:  44%|████▍     | 187/426 [00:01<00:01, 120.95it/s]Loading weights:  47%|████▋     | 201/426 [00:01<00:01, 123.33it/s]Loading weights:  50%|█████     | 214/426 [00:02<00:01, 124.61it/s]Loading weights:  53%|█████▎    | 227/426 [00:02<00:01, 121.59it/s]Loading weights:  56%|█████▋    | 240/426 [00:02<00:01, 120.62it/s]Loading weights:  60%|█████▉    | 254/426 [00:02<00:01, 123.29it/s]Loading weights:  63%|██████▎   | 267/426 [00:02<00:01, 124.90it/s]Loading weights:  66%|██████▌   | 280/426 [00:02<00:01, 115.13it/s]Loading weights:  69%|██████▉   | 293/426 [00:02<00:01, 116.16it/s]Loading weights:  72%|███████▏  | 307/426 [00:02<00:00, 120.73it/s]Loading weights:  75%|███████▌  | 320/426 [00:02<00:00, 123.20it/s]Loading weights:  78%|███████▊  | 333/426 [00:03<00:00, 122.22it/s]Loading weights:  81%|████████  | 346/426 [00:03<00:00, 122.54it/s]Loading weights:  85%|████████▍ | 360/426 [00:03<00:00, 124.65it/s]Loading weights:  89%|████████▊ | 378/426 [00:03<00:00, 140.26it/s]Loading weights:  92%|█████████▏| 393/426 [00:03<00:00, 131.04it/s]Loading weights:  96%|█████████▌| 408/426 [00:03<00:00, 134.45it/s]Loading weights:  99%|█████████▉| 422/426 [00:03<00:00, 112.62it/s]Loading weights: 100%|██████████| 426/426 [00:03<00:00, 111.65it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+100/1000 18s
+200/1000 34s
+300/1000 49s
+400/1000 65s
+500/1000 81s
+600/1000 96s
+700/1000 111s
+800/1000 127s
+900/1000 144s
+1000/1000 159s
+wrote 1000 in 159s
+=== qwen3.5-4b gsm8k 2026-12-19T15:43:22-05:00
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights:   0%|          | 1/426 [00:00<02:40,  2.66it/s]Loading weights:   3%|▎         | 14/426 [00:00<00:11, 36.90it/s]Loading weights:   7%|▋         | 28/426 [00:00<00:06, 63.26it/s]Loading weights:  10%|▉         | 42/426 [00:00<00:04, 83.37it/s]Loading weights:  13%|█▎        | 55/426 [00:00<00:03, 96.36it/s]Loading weights:  16%|█▌        | 67/426 [00:00<00:03, 100.71it/s]Loading weights:  19%|█▉        | 81/426 [00:01<00:03, 108.74it/s]Loading weights:  22%|██▏       | 95/426 [00:01<00:02, 114.81it/s]Loading weights:  25%|██▌       | 108/426 [00:01<00:02, 118.86it/s]Loading weights:  28%|██▊       | 121/426 [00:01<00:02, 119.28it/s]Loading weights:  31%|███▏      | 134/426 [00:01<00:02, 118.41it/s]Loading weights:  35%|███▍      | 148/426 [00:01<00:02, 121.50it/s]Loading weights:  39%|███▉      | 166/426 [00:01<00:01, 134.85it/s]Loading weights:  42%|████▏     | 181/426 [00:01<00:01, 134.13it/s]Loading weights:  46%|████▌     | 195/426 [00:01<00:01, 134.34it/s]Loading weights:  49%|████▉     | 209/426 [00:02<00:01, 123.01it/s]Loading weights:  53%|█████▎    | 225/426 [00:02<00:01, 127.70it/s]Loading weights:  56%|█████▌    | 239/426 [00:02<00:01, 125.18it/s]Loading weights:  59%|█████▉    | 253/426 [00:02<00:01, 123.54it/s]Loading weights:  62%|██████▏   | 266/426 [00:02<00:01, 108.72it/s]Loading weights:  65%|██████▌   | 279/426 [00:02<00:01, 112.00it/s]Loading weights:  69%|██████▉   | 293/426 [00:02<00:01, 116.46it/s]Loading weights:  72%|███████▏  | 307/426 [00:02<00:00, 119.39it/s]Loading weights:  75%|███████▌  | 320/426 [00:02<00:00, 122.17it/s]Loading weights:  78%|███████▊  | 333/426 [00:03<00:00, 122.37it/s]Loading weights:  81%|████████  | 346/426 [00:03<00:00, 122.51it/s]Loading weights:  85%|████████▍ | 360/426 [00:03<00:00, 125.44it/s]Loading weights:  88%|████████▊ | 377/426 [00:03<00:00, 131.69it/s]Loading weights:  92%|█████████▏| 393/426 [00:03<00:00, 139.41it/s]Loading weights:  96%|█████████▌| 407/426 [00:03<00:00, 138.65it/s]Loading weights:  99%|█████████▉| 421/426 [00:03<00:00, 120.36it/s]Loading weights: 100%|██████████| 426/426 [00:03<00:00, 112.78it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+100/200 1954s
+200/200 3728s
+wrote 200 in 3728s
+BASELINE_DONE 2026-12-19T16:45:43-05:00

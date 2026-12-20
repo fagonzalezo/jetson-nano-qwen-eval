@@ -1,0 +1,27 @@
+{
+    "input_file": "/job/scripts/prompt.json",
+    "responses": [
+        {
+            "batch_idx": 0,
+            "finish_reason": "max-length",
+            "formatted_complete_request": "<|im_start|>user\nExplain in three sentences why the sky is blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+            "formatted_system_prompt": "",
+            "generated_token_count": 128,
+            "messages": [
+                {
+                    "content": [
+                        {
+                            "text": "Explain in three sentences why the sky is blue.",
+                            "type": "text"
+                        }
+                    ],
+                    "role": "user"
+                }
+            ],
+            "output_text": "The sky appears blue because of a phenomenon called **Rayleigh scattering**, which occurs when sunlight interacts with the molecules in Earth's atmosphere. Sunlight, which is white and composed of all colors of the visible spectrum, enters the atmosphere and gets scattered by these gas molecules. Shorter wavelengths, such as blue and violet light, are scattered much more effectively by the air molecules than the longer wavelengths like red or green. Although the atmosphere does scatter some violet light, the human eye is much more sensitive to blue light, so we perceive the scattered blue light as the color of the sky.\n\n**Note:** While the explanation above is accurate,",
+            "request_idx": 0,
+            "spec_acceptance_length": 0.0,
+            "spec_verify_count": 0
+        }
+    ]
+}

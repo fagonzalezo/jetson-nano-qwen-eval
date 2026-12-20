@@ -1,0 +1,11 @@
+{
+  "batch_size": 1,
+  "temperature": 0.0,
+  "top_k": 1,
+  "max_generate_length": 128,
+  "apply_chat_template": true,
+  "enable_thinking": false,
+  "requests": [
+    {"messages": [{"role": "user", "content": "Explain in three sentences why the sky is blue."}]}
+  ]
+}

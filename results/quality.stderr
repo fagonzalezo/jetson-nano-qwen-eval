@@ -1,0 +1,2 @@
+
+harness check mmlu 0.8B: Edge-LLM FP16 and llama.cpp F16 give identical output on 973/1000 items

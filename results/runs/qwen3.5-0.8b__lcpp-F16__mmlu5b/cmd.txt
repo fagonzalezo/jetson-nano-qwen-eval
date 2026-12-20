@@ -1,0 +1,1 @@
+python3 /job/scripts/lcpp_eval.py --model /data/gguf/qwen3.5-0.8b-F16.gguf --input /job/eval/mmlu5b.jsonl --max-tokens 16 --output /job/out/runs/qwen3.5-0.8b__lcpp-F16__mmlu5b/out.json 

@@ -1,0 +1,18 @@
+#!/bin/bash
+# Run a command in a gc-llm container with the host's CUDA and TensorRT mounted.
+#   gcllm <name> [-d] <cmd...>     container is named gc-llm-<name>; -d = detached
+# Mounts: ~/gc/runs/llm-bench -> /job, ~/gc/data/llm -> /data
+# Memory guard: the container may use at most GCLLM_MEM (default 6g) of RAM and no swap, so a runaway
+# process is OOM-killed inside its container instead of swapping the whole board into a hang.
+set -euo pipefail
+NAME=$1; shift
+MODE=(--rm)
+if [ "${1:-}" = "-d" ]; then MODE=(-d); shift; fi
+mapfile -t TRT < ~/gc/llm/trt-mounts.args
+MEM=${GCLLM_MEM:-6g}
+exec docker run "${MODE[@]}" --name "gc-llm-$NAME" --runtime nvidia -e NVIDIA_VISIBLE_DEVICES=all \
+  --memory "$MEM" --memory-swap "$MEM" \
+  --ipc=host --user "$(id -u):$(id -g)" -e HOME=/tmp -e PYTHONUNBUFFERED=1 \
+  -v /usr/local/cuda-13.2:/usr/local/cuda-13.2:ro "${TRT[@]}" \
+  -v "$HOME/gc/runs/llm-bench:/job" -v "$HOME/gc/data/llm:/data" -w /job \
+  gc-llm:1 "$@"

@@ -1,0 +1,268 @@
+[14:27:00.176] [INFO] [llmEngineConfig.cpp:1642:parseEngineConfig] reading /data/engines/qwen3.5-0.8b-int4awq-h4/llm/config.json
+[14:27:00.177] [INFO] [llmRuntimeUtils.cpp:633:collectRopeConfig] Collected rope config: RopeConfig:  type: MRope  rotaryScale: 1  rotaryTheta: 1e+07  partialRotaryFactor: 1  maxPositionEmbeddings: 262144
+[14:27:00.177] [INFO] [llmEngineConfig.cpp:1893:parseEngineConfig] LLMEngineConfig{ hiddenSize=1024 vocabSize=248320 outputVocabSize=248320 numDecoderLayers=24 numAttentionLayers=6 numKVHeads=2 headDim=256 rotaryDim=64 maxBatch=1 maxInputLen=2048 maxKVCapacity=2200 kvPoolPages=18 numSwaPages=0 swaKVCacheMode=full gemmaPleEnabled=false gemmaPleLayerCount=0 gemmaPleHiddenSize=0 padTokenId=-1 isSpecDecodeBase=false specDecodeType=0 loraRank=0 numLinearAttnLayers=18 recurrentStateDtype=0 convStateDtype=1 eosTokenIds=[248044] layers=[0:+gdn[16, 128, 128]+conv[6144, 4],1:+gdn[16, 128, 128]+conv[6144, 4],2:+gdn[16, 128, 128]+conv[6144, 4],3:kv(2x256,cap=0),4:+gdn[16, 128, 128]+conv[6144, 4],5:+gdn[16, 128, 128]+conv[6144, 4],6:+gdn[16, 128, 128]+conv[6144, 4],7:kv(2x256,cap=0),8:+gdn[16, 128, 128]+conv[6144, 4],9:+gdn[16, 128, 128]+conv[6144, 4],10:+gdn[16, 128, 128]+conv[6144, 4],11:kv(2x256,cap=0),12:+gdn[16, 128, 128]+conv[6144, 4],13:+gdn[16, 128, 128]+conv[6144, 4],14:+gdn[16, 128, 128]+conv[6144, 4],15:kv(2x256,cap=0),16:+gdn[16, 128, 128]+conv[6144, 4],17:+gdn[16, 128, 128]+conv[6144, 4],18:+gdn[16, 128, 128]+conv[6144, 4],19:kv(2x256,cap=0),20:+gdn[16, 128, 128]+conv[6144, 4],21:+gdn[16, 128, 128]+conv[6144, 4],22:+gdn[16, 128, 128]+conv[6144, 4],23:kv(2x256,cap=0)] }
+[14:27:00.177] [INFO] [trtUtils.cpp:120:loadEdgellmPluginLib] TensorRT Edge-LLM plugin: /job/src/TensorRT-Edge-LLM/build/lib/libNvInfer_edgellm_plugin.so
+[14:27:00.350] [INFO] [externalWeightManager.cpp:1120:report] Loaded 144 transformed model weight tensor(s) in 79 ms
+[14:27:00.350] [INFO] [llmRuntimeUtils.cpp:901:loadEmbeddingTable] Loading embedding artifact into device memory
+[14:27:00.624] [INFO] [llmRuntimeUtils.cpp:988:loadEmbeddingTable] Loaded FP16 embedding: [248320, 1024]
+[14:27:00.624] [INFO] [llmEngineConfig.cpp:1642:parseEngineConfig] reading /data/engines/qwen3.5-0.8b-int4awq-h4/llm/config.json
+[14:27:00.625] [INFO] [llmRuntimeUtils.cpp:633:collectRopeConfig] Collected rope config: RopeConfig:  type: MRope  rotaryScale: 1  rotaryTheta: 1e+07  partialRotaryFactor: 1  maxPositionEmbeddings: 262144
+[14:27:00.625] [INFO] [llmEngineConfig.cpp:1893:parseEngineConfig] LLMEngineConfig{ hiddenSize=1024 vocabSize=248320 outputVocabSize=248320 numDecoderLayers=24 numAttentionLayers=6 numKVHeads=2 headDim=256 rotaryDim=64 maxBatch=1 maxInputLen=2048 maxKVCapacity=2200 kvPoolPages=18 numSwaPages=0 swaKVCacheMode=full gemmaPleEnabled=false gemmaPleLayerCount=0 gemmaPleHiddenSize=0 padTokenId=-1 isSpecDecodeBase=false specDecodeType=0 loraRank=0 numLinearAttnLayers=18 recurrentStateDtype=0 convStateDtype=1 eosTokenIds=[248044] layers=[0:+gdn[16, 128, 128]+conv[6144, 4],1:+gdn[16, 128, 128]+conv[6144, 4],2:+gdn[16, 128, 128]+conv[6144, 4],3:kv(2x256,cap=0),4:+gdn[16, 128, 128]+conv[6144, 4],5:+gdn[16, 128, 128]+conv[6144, 4],6:+gdn[16, 128, 128]+conv[6144, 4],7:kv(2x256,cap=0),8:+gdn[16, 128, 128]+conv[6144, 4],9:+gdn[16, 128, 128]+conv[6144, 4],10:+gdn[16, 128, 128]+conv[6144, 4],11:kv(2x256,cap=0),12:+gdn[16, 128, 128]+conv[6144, 4],13:+gdn[16, 128, 128]+conv[6144, 4],14:+gdn[16, 128, 128]+conv[6144, 4],15:kv(2x256,cap=0),16:+gdn[16, 128, 128]+conv[6144, 4],17:+gdn[16, 128, 128]+conv[6144, 4],18:+gdn[16, 128, 128]+conv[6144, 4],19:kv(2x256,cap=0),20:+gdn[16, 128, 128]+conv[6144, 4],21:+gdn[16, 128, 128]+conv[6144, 4],22:+gdn[16, 128, 128]+conv[6144, 4],23:kv(2x256,cap=0)] }
+[14:27:00.625] [INFO] [trtEngineExecutor.cpp:336:TrtEngineExecutor] loading engine file: /data/engines/qwen3.5-0.8b-int4awq-h4/llm/llm.engine
+[14:27:00.764] [INFO] [TensorRT] [MS] Running engine with multi stream info
+[14:27:00.764] [INFO] [TensorRT] [MS] Number of aux streams is 2
+[14:27:00.764] [INFO] [TensorRT] [MS] Number of total worker streams is 3
+[14:27:00.764] [INFO] [TensorRT] [MS] The main stream provided by execute/enqueue calls is the first worker stream
+[14:27:01.467] [INFO] [TensorRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +0, now: CPU 0, GPU 243 (MiB)
+[14:27:01.467] [INFO] [trtUtils.cpp:531:setNonBlockingAuxStreams] configured 2 non-blocking auxiliary stream(s) for execution context
+[14:27:01.467] [INFO] [trtEngineExecutor.cpp:359:TrtEngineExecutor] engine loaded successfully (241 I/O tensors)
+[14:27:01.467] [INFO] [modelArtifacts.cpp:212:loadFromEngineDir] Base EngineExecutor successfully loaded from /data/engines/qwen3.5-0.8b-int4awq-h4/llm/llm.engine.
+[14:27:01.470] [INFO] [externalWeightManager.cpp:1329:validateAgainstEngine] Validated 144 external weight tensor(s) for base
+[14:27:01.470] [INFO] [modelArtifacts.cpp:68:loadTokenizer] Start loading tokenizer from model directory: /data/engines/qwen3.5-0.8b-int4awq-h4/llm
+[14:27:02.476] [INFO] [tokenizer.cpp:584:loadVocabulary] Loaded 248044 vocabulary tokens
+[14:27:02.762] [INFO] [tokenizer.cpp:115:loadFromHF] Loaded 33 special tokens
+[14:27:02.939] [INFO] [tokenizer.cpp:143:loadFromHF] Successfully loaded tokenizer from /data/engines/qwen3.5-0.8b-int4awq-h4/llm (vocab_size=248077)
+[14:27:03.030] [INFO] [modelArtifacts.cpp:71:loadTokenizer] Tokenizer successfully loaded from model directory: /data/engines/qwen3.5-0.8b-int4awq-h4/llm
+[14:27:03.030] [INFO] [modelArtifacts.cpp:78:loadTokenizer] Loaded 1 EOS token IDs from config
+[14:27:03.030] [INFO] [runtimeCoordinator.cpp:74:RuntimeCoordinator] RuntimeCoordinator running single-device inline (no worker thread).
+[14:27:03.031] [INFO] [chatTemplate.cpp:671:load] Loaded provider Jinja chat template through Pantor Inja from /data/engines/qwen3.5-0.8b-int4awq-h4/llm/chat_template.jinja
+[14:27:03.032] [INFO] [llmRankRuntime.cpp:328:initializeCommon] Runtime batch size set to: 1 (from engine bundle)
+[14:27:03.039] [INFO] [kvCacheManager.cpp:161:KVCacheManager] KVCacheManager(dtype=kHALF, layers=6, uniform=true) KV cache pool allocation: 28311552 bytes (27.00 MiB)
+[14:27:03.242] [INFO] [llmRankRuntime.cpp:528:initializeCommon] Runtime tensors successfully allocated.
+[14:27:03.242] [INFO] [guidedDecoder.cpp:840:initialize] GuidedDecoder initialized: maxBatchSize=1 maxRowsPerSlot=1 outputVocabSize=248320 bitmaskSize=7760 reducedVocab=no bitmaskBuffers=0.06 MB
+[14:27:03.270] [INFO] [llmRankRuntime.cpp:729:initializeCommon] Setup shared execution context memory: 90182144 bytes (base requires: 90182144, strategy requires: 0, vision requires: 0, audio requires: 0, action requires: 0)
+[14:27:03.270] [INFO] [runtimeCoordinator.cpp:319:operator()] [parallel rank 0/1] Runtime initialized.
+[14:27:03.271] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:04.036] [INFO] [trtEngineExecutor.cpp:615:captureGraph] captured graph (hash=0x4304c86cfdb2302e)
+[14:27:04.037] [INFO] [decoderRegistry.cpp:141:captureCudaGraphs] Successfully captured decoding CUDA graphs for active decoding strategies.
+[14:27:04.039] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:05.082] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:05.098] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:06.122] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:06.137] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:07.070] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:07.083] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:07.996] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:08.008] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:08.922] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:08.935] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:09.848] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:09.861] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:10.776] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:10.789] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:11.702] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:11.714] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:12.629] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:12.642] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:13.555] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:13.568] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:14.482] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:14.494] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:15.408] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:15.421] [INFO] [TensorRT] Switching optimization profile from: 1 to 0. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+[14:27:16.335] [INFO] [TensorRT] Switching optimization profile from: 0 to 1. Please ensure there are no enqueued operations pending in this context prior to switching profiles
+{
+  "invocation_gpu_ms": {
+    "decode_round": {
+      "count": 10,
+      "max": 12.006912231445313,
+      "mean": 11.924844932556152,
+      "median": 11.921183586120605,
+      "min": 11.835488319396973,
+      "p95": 12.006912231445313,
+      "p99": 12.006912231445313,
+      "stddev": 0.04423777971576489
+    },
+    "forward/base": {
+      "count": 20,
+      "max": 914.9827270507813,
+      "mean": 462.115974521637,
+      "median": 911.8863525390625,
+      "min": 10.859487533569336,
+      "p95": 914.9827270507813,
+      "p99": 914.9827270507813,
+      "stddev": 451.17075572585867
+    },
+    "llm_generation": {
+      "count": 10,
+      "max": 11.437727928161621,
+      "mean": 11.344499206542968,
+      "median": 11.334943771362305,
+      "min": 11.245344161987305,
+      "p95": 11.437727928161621,
+      "p99": 11.437727928161621,
+      "stddev": 0.0482329897569616
+    },
+    "llm_prefill": {
+      "count": 10,
+      "max": 915.5135498046875,
+      "mean": 913.8044067382813,
+      "median": 913.7881469726563,
+      "min": 912.3964233398438,
+      "p95": 915.5135498046875,
+      "p99": 915.5135498046875,
+      "stddev": 0.9100470580552802
+    }
+  },
+  "invocation_shapes": [
+    {
+      "gpu_ms": {
+        "count": 10,
+        "max": 915.5135498046875,
+        "mean": 913.8044067382813,
+        "median": 913.7881469726563,
+        "min": 912.3964233398438,
+        "p95": 915.5135498046875,
+        "p99": 915.5135498046875,
+        "stddev": 0.9100470580552802
+      },
+      "identity": {
+        "batch_size": 0,
+        "forward": false,
+        "forward_index": -1,
+        "parent_stage": "",
+        "past_lengths": [],
+        "query_tokens": 0,
+        "round": -1,
+        "selected_tokens": 0,
+        "stage": "llm_prefill",
+        "workload": 0
+      }
+    },
+    {
+      "gpu_ms": {
+        "count": 10,
+        "max": 12.006912231445313,
+        "mean": 11.924844932556152,
+        "median": 11.921183586120605,
+        "min": 11.835488319396973,
+        "p95": 12.006912231445313,
+        "p99": 12.006912231445313,
+        "stddev": 0.04423777971576489
+      },
+      "identity": {
+        "batch_size": 0,
+        "forward": false,
+        "forward_index": -1,
+        "parent_stage": "",
+        "past_lengths": [],
+        "query_tokens": 0,
+        "round": 0,
+        "selected_tokens": 0,
+        "stage": "decode_round",
+        "workload": 0
+      }
+    },
+    {
+      "gpu_ms": {
+        "count": 10,
+        "max": 11.437727928161621,
+        "mean": 11.344499206542968,
+        "median": 11.334943771362305,
+        "min": 11.245344161987305,
+        "p95": 11.437727928161621,
+        "p99": 11.437727928161621,
+        "stddev": 0.0482329897569616
+      },
+      "identity": {
+        "batch_size": 0,
+        "forward": false,
+        "forward_index": -1,
+        "parent_stage": "decode_round",
+        "past_lengths": [],
+        "query_tokens": 0,
+        "round": 0,
+        "selected_tokens": 0,
+        "stage": "llm_generation",
+        "workload": 0
+      }
+    },
+    {
+      "gpu_ms": {
+        "count": 10,
+        "max": 11.042367935180664,
+        "mean": 10.945657539367676,
+        "median": 10.93881607055664,
+        "min": 10.859487533569336,
+        "p95": 11.042367935180664,
+        "p99": 11.042367935180664,
+        "stddev": 0.044173467531714715
+      },
+      "identity": {
+        "batch_size": 1,
+        "forward": true,
+        "forward_index": 0,
+        "parent_stage": "llm_generation",
+        "past_lengths": [
+          2048
+        ],
+        "query_tokens": 1,
+        "round": 0,
+        "selected_tokens": 1,
+        "stage": "forward/base",
+        "workload": 0
+      }
+    },
+    {
+      "gpu_ms": {
+        "count": 10,
+        "max": 914.9827270507813,
+        "mean": 913.2862915039062,
+        "median": 913.269775390625,
+        "min": 911.8863525390625,
+        "p95": 914.9827270507813,
+        "p99": 914.9827270507813,
+        "stddev": 0.8887302330054837
+      },
+      "identity": {
+        "batch_size": 1,
+        "forward": true,
+        "forward_index": 0,
+        "parent_stage": "llm_prefill",
+        "past_lengths": [
+          0
+        ],
+        "query_tokens": 2048,
+        "round": -1,
+        "selected_tokens": 1,
+        "stage": "forward/base",
+        "workload": 0
+      }
+    }
+  ],
+  "non_steady_request_wall_ms": {
+    "count": 0,
+    "max": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "stddev": 0.0
+  },
+  "request_wall_ms": {
+    "count": 10,
+    "max": 928.0108642578125,
+    "mean": 926.3251831054688,
+    "median": 926.2968139648438,
+    "min": 924.958984375,
+    "p95": 928.0108642578125,
+    "p99": 928.0108642578125,
+    "stddev": 0.9083109846158249
+  },
+  "workload_request_wall_ms": {
+    "0": {
+      "count": 10,
+      "max": 928.0108642578125,
+      "mean": 926.3251831054688,
+      "median": 926.2968139648438,
+      "min": 924.958984375,
+      "p95": 928.0108642578125,
+      "p99": 928.0108642578125,
+      "stddev": 0.9083109846158249
+    }
+  }
+}
+Benchmark report: "/job/out/runs/qwen3.5-0.8b__trt-int4awq-h4__pp2048/report/report.json"
+[14:27:16.351] [INFO] [llm_bench.cpp:458:main] Device drain before teardown: 0.0 ms (no error)
+[14:27:16.390] [INFO] [trtEngineExecutor.cpp:460:~TrtEngineExecutor] llm.engine: 13 graph replays, 1 graphs cached

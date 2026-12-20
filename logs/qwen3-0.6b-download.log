@@ -1,0 +1,23 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Still waiting to acquire lock on models/hf/qwen3-0.6b/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Downloading 'model.safetensors' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b.incomplete'
+Downloading 'tokenizer.json' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4.incomplete'
+Downloading 'merges.txt' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/PtHk0z_I45atnj23IIRhTExwT3w=.31349551d90c7606f325fe0f11bbb8bd5fa0d7c7.incomplete'
+Downloading '.gitattributes' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Download complete. Moving file to models/hf/qwen3-0.6b/.gitattributes
+Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  7.87it/s]Download complete. Moving file to models/hf/qwen3-0.6b/merges.txt
+Downloading 'README.md' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.a50b19e76f5274f9ec99f5a5d99873dca5bff25e.incomplete'
+Download complete. Moving file to models/hf/qwen3-0.6b/README.md
+Downloading 'LICENSE' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/DhCjcNQuMpl4FL346qr3tvNUCgY=.6634c8cc3133b3848ec74b9f275acaaa1ea618ab.incomplete'
+Downloading 'generation_config.json' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.20a8a9156fc8c3f25295ca067f61fdf120d517c5.incomplete'
+Downloading 'config.json' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.f5c3703b78ae2a478ae15b247e9f855e0ce2107b.incomplete'
+Downloading 'tokenizer_config.json' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.417d038a63fa3de29cfde265caedae14d1a58d92.incomplete'
+Download complete. Moving file to models/hf/qwen3-0.6b/LICENSE
+Download complete. Moving file to models/hf/qwen3-0.6b/generation_config.json
+Download complete. Moving file to models/hf/qwen3-0.6b/config.json
+Download complete. Moving file to models/hf/qwen3-0.6b/tokenizer_config.json
+Downloading 'vocab.json' to 'models/hf/qwen3-0.6b/.cache/huggingface/download/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to models/hf/qwen3-0.6b/vocab.json
+Download complete. Moving file to models/hf/qwen3-0.6b/tokenizer.json
+Download complete. Moving file to models/hf/qwen3-0.6b/model.safetensors
+Fetching 10 files:  70%|███████   | 7/10 [00:21<00:09,  3.14s/it]Fetching 10 files: 100%|██████████| 10/10 [00:21<00:00,  2.11s/it]
+/home/fgonza/jetson/llm-bench/models/hf/qwen3-0.6b

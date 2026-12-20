@@ -1,0 +1,585 @@
+[16:36:08.917] [INFO] [llmBuilder.cpp:379:build] Using TRT_VERSION=10.16.2
+[16:36:08.918] [INFO] [trtUtils.cpp:120:loadEdgellmPluginLib] TensorRT Edge-LLM plugin: /job/src/TensorRT-Edge-LLM/build/lib/libNvInfer_edgellm_plugin.so
+[16:36:08.929] [INFO] [llmBuilder.cpp:827:parseConfig] Heterogeneous head sizes from kv_layer_configs: 8 layers
+[16:36:08.929] [INFO] [llmBuilder.cpp:397:build] Using __LUNOWUD=-mlir:autotune:num_threads=1 -mlir:collective:fp4=off -cask_fusion:async_policy=1 -peep:fc_h_fusion=off
+[16:36:08.999] [INFO] [TensorRT] [MemUsageChange] Init CUDA: CPU +17, GPU +0, now: CPU 24, GPU 919 (MiB)
+[16:36:09.422] [INFO] [llmBuilder.cpp:445:build] Parsing ONNX model: /data/onnx/qwen3.5-4b-int4awq-h4/llm/model.onnx
+[16:36:09.436] [INFO] [TensorRT] ----------------------------------------------------------------
+[16:36:09.436] [INFO] [TensorRT] Input filename:   /data/onnx/qwen3.5-4b-int4awq-h4/llm/model.onnx
+[16:36:09.436] [INFO] [TensorRT] ONNX IR version:  0.0.10
+[16:36:09.436] [INFO] [TensorRT] Opset version:    24
+[16:36:09.436] [INFO] [TensorRT] Producer name:    pytorch
+[16:36:09.436] [INFO] [TensorRT] Producer version: 2.14.0+cu126
+[16:36:09.436] [INFO] [TensorRT] Domain:           
+[16:36:09.436] [INFO] [TensorRT] Model version:    0
+[16:36:09.436] [INFO] [TensorRT] Doc string:       
+[16:36:09.436] [INFO] [TensorRT] ----------------------------------------------------------------
+[16:36:09.454] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.454] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.455] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.455] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.455] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:09.469] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:09.470] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:09.470] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:09.471] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.471] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.472] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.472] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.472] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.472] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.472] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.472] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.473] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.473] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.473] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.473] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.473] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:09.473] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:09.474] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:09.474] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:09.475] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.475] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.476] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.476] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.476] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.476] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.476] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.476] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.477] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.477] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.477] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.477] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.477] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:09.477] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:09.478] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:09.478] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:09.479] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.479] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.479] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.479] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.480] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.480] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.480] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.480] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.480] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.480] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.481] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.481] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.481] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:09.481] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:09.482] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:09.482] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:09.482] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.855] [INFO] [pluginJitCompiler.cpp:143:compilePluginJitKernel] Compiled XQA kernel for SM87, dtype=1, kv_dtype=1, head_dim=256, q_heads_per_kv=4, tokens_per_page=128, sliding_window=0, spec_decode=0, contiguous_query_swa=0 with NVRTC (127904 bytes, 3365 ms)
+[16:36:12.857] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.858] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.858] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.859] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.859] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.859] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.859] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.860] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.860] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.860] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.861] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.861] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.861] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.861] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.861] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.862] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.862] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.863] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.863] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.864] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.864] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.864] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.864] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.864] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.864] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.865] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.865] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.865] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.865] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.866] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.866] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.866] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.866] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.867] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.867] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.868] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.868] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.868] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.868] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.869] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.869] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.869] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.869] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.869] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.869] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.870] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.870] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.870] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.871] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.871] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.871] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.872] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.872] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.872] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.872] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.873] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.873] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.873] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.873] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.874] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.874] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.874] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.874] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.875] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.875] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.876] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.876] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.876] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.876] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.877] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.877] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.877] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.877] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.878] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.878] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.878] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.878] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.878] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.878] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.879] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.879] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.879] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.880] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.881] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.881] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.881] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.881] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.881] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.882] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.882] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.882] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.882] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.882] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.883] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.883] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.883] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.883] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.884] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.884] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.885] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.885] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.886] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.886] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.886] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.886] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.886] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.886] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.887] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.887] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.887] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.887] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.887] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.887] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.888] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.888] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.889] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.889] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.890] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.890] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.890] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.890] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.890] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.890] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.891] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.891] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.892] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.892] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.892] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.892] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.893] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.893] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.893] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.893] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.894] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.894] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.895] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.895] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.895] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.895] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.895] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.895] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.896] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.896] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.896] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.896] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.896] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.896] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.897] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.897] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.898] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.898] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.899] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.899] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.899] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.899] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.899] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.899] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.900] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.900] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.900] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.900] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.900] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.900] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.901] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.901] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.902] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.902] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.903] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.903] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.903] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.903] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.903] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.903] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.904] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.904] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.904] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.904] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.904] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.904] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.905] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.905] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.906] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.906] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.907] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.907] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.907] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.907] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.907] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.907] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.908] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.908] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.909] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.909] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.909] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.909] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.910] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.910] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.910] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.910] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.911] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.911] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.912] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.912] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.912] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.912] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.912] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.912] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.913] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.913] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.913] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.913] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.913] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.913] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.914] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.914] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.915] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.915] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.916] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.916] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.916] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.916] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.916] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.916] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.917] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.917] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.917] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.917] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.917] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.917] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.918] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.918] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.919] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.919] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.920] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.920] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.920] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.920] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.920] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.920] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.921] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.922] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.922] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.922] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.922] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.922] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.923] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.923] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.924] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.924] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.925] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.925] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.925] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.925] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.925] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.925] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.926] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.926] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.926] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.926] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.927] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.927] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.928] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.928] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.928] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.928] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.929] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.929] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.929] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.929] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.930] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.930] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.930] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.930] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.930] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.931] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.931] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.931] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.931] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.931] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.932] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.932] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.933] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.933] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.935] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.935] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.935] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.935] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.935] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.935] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.936] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.936] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.936] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.936] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.937] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.937] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.937] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.937] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.938] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.938] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.939] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.939] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.939] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.939] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.940] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.940] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.940] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.940] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.940] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.941] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.941] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.941] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.942] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.942] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.943] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.943] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.943] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.943] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.944] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.944] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.944] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.944] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.944] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.945] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.945] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.945] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.945] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.945] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.946] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.946] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.946] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.947] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.947] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.947] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.948] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.948] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.948] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.948] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.948] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.948] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.949] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.949] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.949] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.949] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.950] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.950] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.950] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.950] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.951] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.951] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.952] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.952] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.952] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.952] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.953] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.953] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.953] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.953] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.954] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.954] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.954] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.954] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.955] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.955] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.956] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.956] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.956] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.956] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.957] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.957] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.957] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.957] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.957] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.958] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.958] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.958] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.958] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.958] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.959] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.959] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.960] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.960] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.961] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.961] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.961] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.961] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.961] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.961] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.962] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.962] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.962] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.962] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.962] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.962] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.964] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.964] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.964] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.964] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.965] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.965] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.965] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.965] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.966] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.966] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.966] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.966] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.966] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.966] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.967] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.967] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.967] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.967] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.968] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.968] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.969] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.969] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.969] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.969] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.970] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.970] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.970] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.970] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.971] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.971] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.971] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.971] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.971] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.971] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.972] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.972] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.973] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.973] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.974] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.974] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.974] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.974] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.974] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.974] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.975] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.975] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.975] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.975] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.975] [INFO] [TensorRT] Searching for plugin: causal_conv1d, plugin_version: 1, plugin_namespace: 
+[16:36:12.975] [INFO] [TensorRT] Successfully created plugin: causal_conv1d
+[16:36:12.976] [INFO] [TensorRT] Searching for plugin: gated_delta_net, plugin_version: 1, plugin_namespace: 
+[16:36:12.976] [INFO] [TensorRT] Successfully created plugin: gated_delta_net
+[16:36:12.977] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.977] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.978] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.978] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.978] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.978] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.978] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.978] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.979] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.979] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.980] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.980] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.980] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.980] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.981] [INFO] [TensorRT] Searching for plugin: QkvConcatPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.981] [INFO] [TensorRT] Successfully created plugin: QkvConcatPlugin
+[16:36:12.981] [INFO] [TensorRT] Searching for plugin: AttentionPlugin, plugin_version: 1, plugin_namespace: 
+[16:36:12.982] [INFO] [TensorRT] Successfully created plugin: AttentionPlugin
+[16:36:12.982] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.982] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.983] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.983] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.983] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.983] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.983] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.983] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:12.984] [INFO] [TensorRT] Searching for plugin: Int4GroupwiseGemmPluginV2, plugin_version: 1, plugin_namespace: 
+[16:36:12.984] [INFO] [TensorRT] Successfully created plugin: Int4GroupwiseGemmPluginV2
+[16:36:13.024] [INFO] [llmBuilder.cpp:497:build] Created directory /data/engines/qwen3.5-4b-int4awq-h4/llm for saving LLM engine.
+[16:36:13.817] [INFO] [TensorRT] [MemUsageChange] Init builder kernel library: CPU +140, GPU +107, now: CPU 446, GPU 1294 (MiB)
+[16:36:14.295] [INFO] [TensorRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[16:36:14.382] [INFO] [TensorRT] Compiler backend is used during engine build.
+[16:36:39.767] [INFO] [TensorRT] [GraphReduction] The approximate region cut reduction algorithm is called.
+[16:36:39.790] [INFO] [TensorRT] Detected 260 inputs and 57 output network tensors.
+[16:36:48.388] [INFO] [TensorRT] Total Host Persistent Memory: 275312 bytes
+[16:36:48.388] [INFO] [TensorRT] Total Device Persistent Memory: 0 bytes
+[16:36:48.388] [INFO] [TensorRT] Max Scratch Memory: 34900479 bytes
+[16:36:48.389] [INFO] [TensorRT] [BlockAssignment] Started assigning block shifts. This will take 883 steps to complete.
+[16:36:48.563] [INFO] [TensorRT] [BlockAssignment] Algorithm ShiftNTopDown took 173.878ms to assign 21 blocks to 883 nodes requiring 159390208 bytes.
+[16:36:48.564] [INFO] [TensorRT] Total Activation Memory: 159389184 bytes
+[16:37:01.421] [INFO] [TensorRT] [GraphReduction] The approximate region cut reduction algorithm is called.
+[16:37:01.452] [INFO] [TensorRT] Detected 260 inputs and 57 output network tensors.
+[16:37:05.891] [INFO] [TensorRT] Total Host Persistent Memory: 275312 bytes
+[16:37:05.891] [INFO] [TensorRT] Total Device Persistent Memory: 0 bytes
+[16:37:05.891] [INFO] [TensorRT] Max Scratch Memory: 9746943 bytes
+[16:37:05.893] [INFO] [TensorRT] [BlockAssignment] Started assigning block shifts. This will take 883 steps to complete.
+[16:37:06.064] [INFO] [TensorRT] [BlockAssignment] Algorithm ShiftNTopDown took 170.997ms to assign 21 blocks to 883 nodes requiring 9812992 bytes.
+[16:37:06.065] [INFO] [TensorRT] Total Activation Memory: 9812992 bytes
+[16:37:06.390] [INFO] [TensorRT] Total Weights Memory: 1009683840 bytes
+[16:37:06.420] [INFO] [TensorRT] Compiler backend is used during engine execution.
+[16:37:06.422] [INFO] [TensorRT] Engine generation completed in 52.1273 seconds.
+[16:37:06.430] [INFO] [TensorRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 0 MiB, GPU 1536 MiB
+[16:37:07.430] [INFO] [TensorRT] [MemUsageStats] Peak memory usage during Engine building and serialization: CPU: 4688 MiB
+[16:37:08.478] [INFO] [builderUtils.cpp:450:buildAndSerializeEngine] Engine saved to /data/engines/qwen3.5-4b-int4awq-h4/llm/llm.engine
+[16:37:08.578] [INFO] [pluginUtils.cpp:102:builtForCompact] Compact build report: all 56 attention and recurrent plugin layers reserved the compact workspace.
+[16:37:08.580] [INFO] [llmBuilder.cpp:2261:copyConfig] Copied config.json with builder config to /data/engines/qwen3.5-4b-int4awq-h4/llm/config.json
+[16:37:08.580] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-4b-int4awq-h4/llm/tokenizer_config.json to /data/engines/qwen3.5-4b-int4awq-h4/llm/tokenizer_config.json
+[16:37:08.580] [INFO] [llmBuilder.cpp:2291:copyTokenizerFiles] Copied tokenizer file: tokenizer_config.json
+[16:37:08.612] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-4b-int4awq-h4/llm/tokenizer.json to /data/engines/qwen3.5-4b-int4awq-h4/llm/tokenizer.json
+[16:37:08.612] [INFO] [llmBuilder.cpp:2291:copyTokenizerFiles] Copied tokenizer file: tokenizer.json
+[16:37:08.613] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-4b-int4awq-h4/llm/chat_template.jinja to /data/engines/qwen3.5-4b-int4awq-h4/llm/chat_template.jinja
+[16:37:11.928] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-4b-int4awq-h4/llm/embedding.safetensors to /data/engines/qwen3.5-4b-int4awq-h4/llm/embedding.safetensors
+[16:37:11.928] [INFO] [llmBuilder.cpp:2639:copyEmbeddingFile] Copied embedding.safetensors to /data/engines/qwen3.5-4b-int4awq-h4/llm/embedding.safetensors
+[16:37:15.010] [INFO] [fileUtils.cpp:48:copyFile] Successfully copied /data/onnx/qwen3.5-4b-int4awq-h4/llm/external_int4_ffn_weights.safetensors to /data/engines/qwen3.5-4b-int4awq-h4/llm/external_int4_ffn_weights.safetensors
+[16:37:15.010] [INFO] [llmBuilder.cpp:2679:copyExternalWeightFiles] Copied external weight file: external_int4_ffn_weights.safetensors -> external_int4_ffn_weights.safetensors
+[16:37:15.655] [INFO] [llm_build.cpp:609:main] [TP rank 0/1] LLM engine built successfully.
