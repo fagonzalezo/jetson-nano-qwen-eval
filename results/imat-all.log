@@ -1,0 +1,49 @@
+=== qwen3.5-0.8b 2026-12-20T11:47:14-05:00
+[qwen3.5-0.8b__lcpp-Q4_0_imat__pp2048] exit=0 9s
+[qwen3.5-0.8b__lcpp-Q4_0_imat__tg128-d2048] exit=0 11s
+[qwen3.5-0.8b__lcpp-Q4_0_imat__short] exit=0 10s
+[qwen3.5-0.8b__lcpp-Q4_0_imat__sanity] exit=0 5s
+[qwen3.5-0.8b__lcpp-Q4_K_M_imat__pp2048] exit=0 9s
+[qwen3.5-0.8b__lcpp-Q4_K_M_imat__tg128-d2048] exit=0 12s
+[qwen3.5-0.8b__lcpp-Q4_K_M_imat__short] exit=0 11s
+[qwen3.5-0.8b__lcpp-Q4_K_M_imat__sanity] exit=0 5s
+=== qwen3.5-0.8b lcpp done 2026-12-20T11:48:42-05:00
+[qwen3.5-0.8b__lcpp-Q4_0_imat__mmlu] exit=0 138s
+[qwen3.5-0.8b__lcpp-Q4_K_M_imat__mmlu] exit=0 153s
+=== qwen3.5-0.8b mmlu done 2026-12-20T11:54:40-05:00
+[qwen3.5-0.8b__lcpp-Q4_0_imat__gsm8k] exit=0 818s
+[qwen3.5-0.8b__lcpp-Q4_K_M_imat__gsm8k] exit=0 971s
+=== qwen3.5-0.8b gsm8k done 2026-12-20T12:26:56-05:00
+=== qwen3.5-2b 2026-12-20T12:26:56-05:00
+[qwen3.5-2b__lcpp-Q4_0_imat__pp2048] exit=0 14s
+[qwen3.5-2b__lcpp-Q4_0_imat__tg128-d2048] exit=0 16s
+[qwen3.5-2b__lcpp-Q4_0_imat__short] exit=0 15s
+[qwen3.5-2b__lcpp-Q4_0_imat__sanity] exit=0 6s
+[qwen3.5-2b__lcpp-Q4_K_M_imat__pp2048] exit=0 15s
+[qwen3.5-2b__lcpp-Q4_K_M_imat__tg128-d2048] exit=0 19s
+[qwen3.5-2b__lcpp-Q4_K_M_imat__short] exit=0 17s
+[qwen3.5-2b__lcpp-Q4_K_M_imat__sanity] exit=0 6s
+=== qwen3.5-2b lcpp done 2026-12-20T12:36:04-05:00
+[qwen3.5-2b__lcpp-Q4_0_imat__mmlu] exit=0 196s
+[qwen3.5-2b__lcpp-Q4_K_M_imat__mmlu] exit=0 230s
+=== qwen3.5-2b mmlu done 2026-12-20T12:44:49-05:00
+[qwen3.5-2b__lcpp-Q4_0_imat__gsm8k] exit=0 1363s
+[qwen3.5-2b__lcpp-Q4_K_M_imat__gsm8k] exit=0 1533s
+=== qwen3.5-2b gsm8k done 2026-12-20T13:36:09-05:00
+=== qwen3.5-4b 2026-12-20T13:51:09-05:00
+[qwen3.5-4b__lcpp-Q4_0_imat__pp2048] exit=0 29s
+[qwen3.5-4b__lcpp-Q4_0_imat__tg128-d2048] exit=0 37s
+[qwen3.5-4b__lcpp-Q4_0_imat__short] exit=0 33s
+[qwen3.5-4b__lcpp-Q4_0_imat__sanity] exit=0 9s
+[qwen3.5-4b__lcpp-Q4_K_M_imat__pp2048] exit=0 33s
+[qwen3.5-4b__lcpp-Q4_K_M_imat__tg128-d2048] exit=0 45s
+[qwen3.5-4b__lcpp-Q4_K_M_imat__short] exit=0 41s
+[qwen3.5-4b__lcpp-Q4_K_M_imat__sanity] exit=0 11s
+=== qwen3.5-4b lcpp done 2026-12-20T14:00:39-05:00
+[qwen3.5-4b__lcpp-Q4_0_imat__mmlu] exit=0 431s
+[qwen3.5-4b__lcpp-Q4_K_M_imat__mmlu] exit=0 495s
+=== qwen3.5-4b mmlu done 2026-12-20T14:17:53-05:00
+[qwen3.5-4b__lcpp-Q4_0_imat__gsm8k] exit=0 2856s
+[qwen3.5-4b__lcpp-Q4_K_M_imat__gsm8k] exit=0 3572s
+=== qwen3.5-4b gsm8k done 2026-12-20T16:08:04-05:00
+ALL_IMAT_DONE 2026-12-20T16:08:04-05:00

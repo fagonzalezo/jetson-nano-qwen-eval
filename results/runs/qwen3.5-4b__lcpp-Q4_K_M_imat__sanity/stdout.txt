@@ -1,0 +1,33 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-8f3abef
+model      : /data/gguf/qwen3.5-4b-Q4_K_M_imat.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Explain in three sentences why the sky is blue.
+Sunlight appears white but is actually composed of all the colors of the rainbow, each with a different wavelength. When this light travels through Earth's atmosphere, shorter blue wavelengths are scattered more widely by gas molecules than the longer red wavelengths. This phenomenon, known as Rayleigh scattering, causes the sky to appear blue to our eyes when we look up at it.
+
+[ Prompt: 93.8 t/s | Generation: 18.3 t/s ]
+
+
+Exiting...

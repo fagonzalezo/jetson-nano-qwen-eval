@@ -1,0 +1,174 @@
+0.00.490.772 W model has unused tensor blk.24.attn_norm.weight (size = 8192 bytes) -- ignoring
+0.00.490.780 W model has unused tensor blk.24.post_attention_norm.weight (size = 8192 bytes) -- ignoring
+0.00.490.793 W model has unused tensor blk.24.attn_q.weight (size = 16777216 bytes) -- ignoring
+0.00.490.802 W model has unused tensor blk.24.attn_k.weight (size = 2097152 bytes) -- ignoring
+0.00.490.810 W model has unused tensor blk.24.attn_v.weight (size = 2097152 bytes) -- ignoring
+0.00.490.824 W model has unused tensor blk.24.attn_output.weight (size = 8388608 bytes) -- ignoring
+0.00.490.833 W model has unused tensor blk.24.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.490.835 W model has unused tensor blk.24.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.490.837 W model has unused tensor blk.24.ffn_gate.weight (size = 25165824 bytes) -- ignoring
+0.00.490.846 W model has unused tensor blk.24.ffn_down.weight (size = 25165824 bytes) -- ignoring
+0.00.490.854 W model has unused tensor blk.24.ffn_up.weight (size = 25165824 bytes) -- ignoring
+0.00.490.863 W model has unused tensor blk.24.nextn.eh_proj.weight (size = 16777216 bytes) -- ignoring
+0.00.490.872 W model has unused tensor blk.24.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.490.875 W model has unused tensor blk.24.nextn.hnorm.weight (size = 8192 bytes) -- ignoring
+0.00.490.888 W model has unused tensor blk.24.nextn.shared_head_norm.weight (size = 8192 bytes) -- ignoring
+0.01.878.595 I cmn          init: llama threadpool init, n_threads = 6
+0.01.878.629 I 
+0.01.878.710 I system_info: n_threads = 6 (n_threads_batch = 6) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.878.716 I compute_imatrix: tokenizing the input ..
+0.02.023.658 I compute_imatrix: tokenization took 144.936 ms
+0.02.023.683 I compute_imatrix: computing over 298 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.09.932.689 I compute_imatrix: 7.91 seconds per pass - ETA 39.27 minutes
+1.11.013.797 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+1.11.014.366 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+1.11.014.508 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+1.11.014.533 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+2.29.842.136 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+2.29.842.657 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+2.29.842.809 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+2.29.842.833 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+3.45.276.178 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+3.45.276.706 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+3.45.276.850 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+3.45.276.874 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+5.00.101.112 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+5.00.101.631 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+5.00.101.771 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+5.00.101.794 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+6.14.949.221 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+6.14.949.764 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+6.14.949.902 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+6.14.949.926 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+7.29.777.796 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+7.29.778.316 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+7.29.778.448 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+7.29.778.473 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+8.44.693.295 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+8.44.693.821 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+8.44.693.953 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+8.44.693.976 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+9.59.958.541 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+9.59.959.068 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+9.59.959.201 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+9.59.959.224 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+11.14.809.117 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+11.14.809.622 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+11.14.809.758 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+11.14.809.781 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+12.29.717.922 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+12.29.718.456 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+12.29.718.592 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+12.29.718.616 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+13.44.587.134 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+13.44.587.674 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+13.44.587.819 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+13.44.587.844 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+14.59.434.793 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+14.59.435.324 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+14.59.435.461 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+14.59.435.485 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+16.14.312.888 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+16.14.313.415 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+16.14.313.550 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+16.14.313.574 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+17.29.194.830 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+17.29.195.363 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+17.29.195.499 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+17.29.195.524 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+18.44.109.116 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+18.44.109.653 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+18.44.109.797 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+18.44.109.822 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+19.59.123.789 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+19.59.124.324 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+19.59.124.460 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+19.59.124.485 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+21.14.060.791 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+21.14.061.298 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+21.14.061.428 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+21.14.061.452 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+22.29.207.994 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+22.29.208.532 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+22.29.208.669 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+22.29.208.693 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+23.44.173.067 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+23.44.173.579 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+23.44.173.710 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+23.44.173.734 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+24.59.193.857 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+24.59.194.363 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+24.59.194.493 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+24.59.194.516 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+26.14.131.394 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+26.14.131.933 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+26.14.132.069 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+26.14.132.093 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+27.29.068.468 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+27.29.068.984 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+27.29.069.113 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+27.29.069.136 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+28.44.015.912 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+28.44.016.406 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+28.44.016.533 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+28.44.016.556 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+29.58.941.493 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+29.58.942.036 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+29.58.942.171 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+29.58.942.195 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+31.13.948.451 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+31.13.948.990 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+31.13.949.126 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+31.13.949.151 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+32.28.804.959 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+32.28.805.475 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+32.28.805.607 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+32.28.805.631 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+33.43.740.489 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+33.43.741.047 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+33.43.741.186 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+33.43.741.212 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+34.58.614.016 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+34.58.614.556 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+34.58.614.695 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+34.58.614.720 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+36.13.536.343 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+36.13.536.883 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+36.13.537.019 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+36.13.537.044 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+
+37.20.912.635 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_output.weight'
+37.20.913.111 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_k.weight'
+37.20.913.231 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_v.weight'
+37.20.913.252 W compute_tensor_statistics: no preceding-layer tensor for 'blk.3.attn_q.weight'
+
+

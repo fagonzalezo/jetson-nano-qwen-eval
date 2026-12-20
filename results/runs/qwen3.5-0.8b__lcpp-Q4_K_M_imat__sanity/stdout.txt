@@ -1,0 +1,35 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-8f3abef
+model      : /data/gguf/qwen3.5-0.8b-Q4_K_M_imat.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Explain in three sentences why the sky is blue.
+The sky appears blue because sunlight hits the Earth's atmosphere, and the shorter wavelengths of blue light scatter more than the longer wavelengths of red and orange light. This scattering effect is most pronounced at the upper levels of the atmosphere, where the path length for blue light is sufficient to make the sky look blue.
+
+As the sun rises, the scattered blue light reaches our eyes directly, creating the illusion of a blue sky. This phenomenon is a result of the specific properties of the atmosphere and the way sunlight interacts with molecules and particles in the air.
+
+[ Prompt: 194.0 t/s | Generation: 67.0 t/s ]
+
+
+Exiting...

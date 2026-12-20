@@ -4,7 +4,7 @@
 Reads <runs>/<model>__<runtime>-<variant>__<test>/ directories written by
 jetson/run_one.sh: llama-bench JSON on stdout (llama.cpp) or llm_bench
 report.json (Edge-LLM), plus a tegrastats log sampled every 200 ms.
-Usage: parse.py <runs-dir> [--csv out.csv]
+Usage: parse.py <runs-dir> > runs.csv
 """
 import csv
 import glob

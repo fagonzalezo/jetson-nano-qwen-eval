@@ -17,6 +17,8 @@ LABELS = {
     "trt-fp16": "Edge-LLM FP16",
     "lcpp-Q4_K_M": "llama.cpp Q4_K_M",
     "lcpp-Q4_0": "llama.cpp Q4_0",
+    "lcpp-Q4_K_M_imat": "llama.cpp Q4_K_M + imatrix",
+    "lcpp-Q4_0_imat": "llama.cpp Q4_0 + imatrix",
     "lcpp-F16": "llama.cpp F16",
 }
 ORDER = list(LABELS)

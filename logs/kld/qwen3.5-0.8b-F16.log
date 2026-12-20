@@ -1,0 +1,26 @@
+0.00.424.122 W model has unused tensor blk.24.attn_norm.weight (size = 4096 bytes) -- ignoring
+0.00.424.129 W model has unused tensor blk.24.post_attention_norm.weight (size = 4096 bytes) -- ignoring
+0.00.424.142 W model has unused tensor blk.24.attn_q.weight (size = 8388608 bytes) -- ignoring
+0.00.424.151 W model has unused tensor blk.24.attn_k.weight (size = 1048576 bytes) -- ignoring
+0.00.424.159 W model has unused tensor blk.24.attn_v.weight (size = 1048576 bytes) -- ignoring
+0.00.424.174 W model has unused tensor blk.24.attn_output.weight (size = 4194304 bytes) -- ignoring
+0.00.424.183 W model has unused tensor blk.24.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.424.185 W model has unused tensor blk.24.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.424.187 W model has unused tensor blk.24.ffn_gate.weight (size = 7340032 bytes) -- ignoring
+0.00.424.196 W model has unused tensor blk.24.ffn_down.weight (size = 7340032 bytes) -- ignoring
+0.00.424.204 W model has unused tensor blk.24.ffn_up.weight (size = 7340032 bytes) -- ignoring
+0.00.424.214 W model has unused tensor blk.24.nextn.eh_proj.weight (size = 4194304 bytes) -- ignoring
+0.00.424.223 W model has unused tensor blk.24.nextn.enorm.weight (size = 4096 bytes) -- ignoring
+0.00.424.226 W model has unused tensor blk.24.nextn.hnorm.weight (size = 4096 bytes) -- ignoring
+0.00.424.240 W model has unused tensor blk.24.nextn.shared_head_norm.weight (size = 4096 bytes) -- ignoring
+0.00.535.011 I cmn          init: llama threadpool init, n_threads = 6
+0.00.586.774 I 
+0.00.586.921 I system_info: n_threads = 6 (n_threads_batch = 6) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.587.014 I perplexity: saving all logits to models/kld/qwen3.5-0.8b-F16.kld
+0.00.587.021 I perplexity: tokenizing the input ..
+0.00.841.827 I perplexity: tokenization took 254.798 ms
+0.00.842.012 I perplexity: calculating perplexity over 40 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.03.632.998 I perplexity: 2.69 seconds per pass - ETA 1.78 minutes
+[1]9.7887,[2]15.1740,[3]15.5104,[4]15.7459,[5]15.4356,[6]16.2489,[7]16.5939,[8]17.9288,[9]19.2457,[10]20.0065,[11]20.3075,[12]20.4564,[13]21.1859,[14]20.2485,[15]19.8689,[16]20.2697,[17]18.8009,[18]19.1670,[19]18.9981,[20]18.8578,[21]18.3891,[22]18.2698,[23]17.5474,[24]16.5431,[25]16.2843,[26]15.8654,[27]15.5275,[28]15.3701,[29]15.2840,[30]15.3381,[31]15.2037,[32]15.3475,[33]15.2806,[34]15.5059,[35]15.7160,[36]16.1324,[37]16.3988,[38]16.3504,[39]16.3543,[40]16.5153,
+1.45.374.176 I Final estimate: PPL = 16.5153 +/- 0.49262
+

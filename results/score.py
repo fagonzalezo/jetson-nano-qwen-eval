@@ -9,7 +9,8 @@ import json, glob, math, os, re, sys
 
 RUNS, BASE, EVAL = sys.argv[1:4]
 NAMES = {"trt-int4awq-h4": "Edge-LLM INT4 AWQ + INT4 head", "trt-int4awq": "Edge-LLM INT4 AWQ, FP16 head",
-         "trt-fp16": "Edge-LLM FP16", "lcpp-Q4_0": "llama.cpp Q4_0", "lcpp-Q4_K_M": "llama.cpp Q4_K_M",
+         "trt-fp16": "Edge-LLM FP16", "lcpp-Q4_0_imat": "llama.cpp Q4_0 + imatrix", "lcpp-Q4_0": "llama.cpp Q4_0",
+         "lcpp-Q4_K_M_imat": "llama.cpp Q4_K_M + imatrix", "lcpp-Q4_K_M": "llama.cpp Q4_K_M",
          "lcpp-F16": "llama.cpp F16", "bf16": "BF16 reference (transformers)"}
 ORDER = list(NAMES)[::-1]
 

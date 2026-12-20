@@ -1,0 +1,11 @@
+100/1000 done, 40s
+200/1000 done, 79s
+300/1000 done, 128s
+400/1000 done, 171s
+500/1000 done, 229s
+600/1000 done, 265s
+700/1000 done, 310s
+800/1000 done, 370s
+900/1000 done, 444s
+1000/1000 done, 487s
+wrote 1000 responses in 487s
