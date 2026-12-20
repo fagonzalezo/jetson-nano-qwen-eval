@@ -1,0 +1,33 @@
+{
+ "seed": 0,
+ "target_tokens": 150000,
+ "total_tokens": 152627,
+ "sources": {
+  "chat": {
+   "documents": 52,
+   "tokens": 61032,
+   "dropped_for_overlap": 0
+  },
+  "wiki": {
+   "documents": 34,
+   "tokens": 61197,
+   "dropped_for_overlap": 0
+  },
+  "code": {
+   "documents": 12,
+   "tokens": 15162,
+   "dropped_for_overlap": 0
+  },
+  "multi": {
+   "documents": 26,
+   "tokens": 15170,
+   "dropped_for_overlap": 0
+  }
+ },
+ "dataset_revisions": {
+  "HuggingFaceH4/ultrachat_200k": "8049631c405ae6576f93f445c6b8166f76f5505a",
+  "Salesforce/wikitext": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "wikimedia/wikipedia": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa"
+ },
+ "tokenizer": "models/hf/qwen3.5-2b"
+}

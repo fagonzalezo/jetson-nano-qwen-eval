@@ -1,28 +1,28 @@
-Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Downloading 'model.safetensors-00001-of-00001.safetensors' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/6dTPw9eW4CpbtT2iWfdBnR0Yw_U=.aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1.incomplete'
-Downloading 'README.md' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.2efa49d346c547ea81cd3d1310f414df25934f45.incomplete'
-Downloading 'merges.txt' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/PtHk0z_I45atnj23IIRhTExwT3w=.a494e019ca1502219fd0128658b979e5f05ae8e8.incomplete'
-Downloading 'config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.d30a15be1bbfd610f58ad80f1fbeb6778f58a80f.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/README.md
-Downloading 'model.safetensors.index.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.69a41758e1138259916d08b99b56fada441fd502.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/config.json
-Download complete. Moving file to models/hf/qwen3.5-2b/model.safetensors.index.json
-Download complete. Moving file to models/hf/qwen3.5-2b/merges.txt
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Downloading 'merges.txt' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/PtHk0z_I45atnj23IIRhTExwT3w=.a494e019ca1502219fd0128658b979e5f05ae8e8.incomplete'
+Downloading 'model.safetensors-00001-of-00001.safetensors' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/6dTPw9eW4CpbtT2iWfdBnR0Yw_U=.aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1.incomplete'
 Downloading 'chat_template.jinja' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/yIUQ6Jg7XpBWXEkozaEkS2ih05g=.0ef09f214eaa6d9bca297988afc1454b5827b2c7.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/chat_template.jinja
-Downloading '.gitattributes' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
-Downloading 'tokenizer.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42.incomplete'
-Downloading 'tokenizer_config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.fae3ce993e07c092ad024dde45e592379fde91bb.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/tokenizer_config.json
+Downloading 'model.safetensors.index.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.69a41758e1138259916d08b99b56fada441fd502.incomplete'
 Downloading 'LICENSE' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/DhCjcNQuMpl4FL346qr3tvNUCgY=.f938136e3adacfd92be087f6e113b5d6d97f678f.incomplete'
-Downloading 'video_preprocessor_config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/7uK9jxGLvsg8Gxgsd_3Bi0MthgM=.3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/video_preprocessor_config.json
-Downloading 'vocab.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.0aa0ce0658d60ac4a5d609f4eadb0e8e43514176.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/.gitattributes
-Fetching 13 files:   8%|▊         | 1/13 [00:00<00:03,  3.84it/s]Downloading 'preprocessor_config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/PYH5dHjks7Ei0Yd3X0Z8xIwsCNQ=.2ea84a437d448ff71b08df68fdd949d5cc4ebb64.incomplete'
-Download complete. Moving file to models/hf/qwen3.5-2b/vocab.json
 Download complete. Moving file to models/hf/qwen3.5-2b/LICENSE
+Download complete. Moving file to models/hf/qwen3.5-2b/chat_template.jinja
+Download complete. Moving file to models/hf/qwen3.5-2b/model.safetensors.index.json
+Downloading 'config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.d30a15be1bbfd610f58ad80f1fbeb6778f58a80f.incomplete'
+Download complete. Moving file to models/hf/qwen3.5-2b/config.json
+Downloading '.gitattributes' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Download complete. Moving file to models/hf/qwen3.5-2b/merges.txt
+Download complete. Moving file to models/hf/qwen3.5-2b/.gitattributes
+Fetching 13 files:   8%|▊         | 1/13 [00:00<00:01,  6.05it/s]Downloading 'README.md' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.2efa49d346c547ea81cd3d1310f414df25934f45.incomplete'
+Download complete. Moving file to models/hf/qwen3.5-2b/README.md
+Downloading 'tokenizer.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42.incomplete'
+Downloading 'preprocessor_config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/PYH5dHjks7Ei0Yd3X0Z8xIwsCNQ=.2ea84a437d448ff71b08df68fdd949d5cc4ebb64.incomplete'
+Downloading 'tokenizer_config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.fae3ce993e07c092ad024dde45e592379fde91bb.incomplete'
 Download complete. Moving file to models/hf/qwen3.5-2b/preprocessor_config.json
+Download complete. Moving file to models/hf/qwen3.5-2b/tokenizer_config.json
+Downloading 'video_preprocessor_config.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/7uK9jxGLvsg8Gxgsd_3Bi0MthgM=.3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe.incomplete'
+Downloading 'vocab.json' to 'models/hf/qwen3.5-2b/.cache/huggingface/download/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.0aa0ce0658d60ac4a5d609f4eadb0e8e43514176.incomplete'
+Download complete. Moving file to models/hf/qwen3.5-2b/video_preprocessor_config.json
+Download complete. Moving file to models/hf/qwen3.5-2b/vocab.json
 Download complete. Moving file to models/hf/qwen3.5-2b/tokenizer.json
 Download complete. Moving file to models/hf/qwen3.5-2b/model.safetensors-00001-of-00001.safetensors
-Fetching 13 files:  54%|█████▍    | 7/13 [00:45<00:40,  6.72s/it]Fetching 13 files: 100%|██████████| 13/13 [00:45<00:00,  3.47s/it]
-/home/fgonza/jetson/llm-bench/models/hf/qwen3.5-2b
+Fetching 13 files:  54%|█████▍    | 7/13 [00:45<00:40,  6.76s/it]Fetching 13 files: 100%|██████████| 13/13 [00:45<00:00,  3.49s/it]
+/home/fgonza/jetson/jetson-nano-qwen-eval/models/hf/qwen3.5-2b
